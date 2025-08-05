@@ -1,50 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="stylesheet" href="./css/weather-icons.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./css/weather-icons.css" />
     <script src="script.js" defer></script>
     <title>Weather App</title>
-</head>
-<body>
+  </head>
+  <body>
     <form id="weatherForm">
-        <label label="weatherSearch">Location to get weather from:</label>
-        <input type="text" id="weatherSearch" name="weatherSearch" required>
-        <button type="submit">Submit</button>
+      <label label="weatherSearch">Location to get weather from:</label>
+      <input type="text" id="weatherSearch" name="weatherSearch" required />
+      <button type="submit" id="submit">Submit</button>
     </form>
-    <div class="container" >
-        <p id="loadingMessage" style="display: none;">Loading...</p>
-        <table>
-            <thead>
-                <th>Data</th>
-                <th>Response</th>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Location</td>
-                    <td id="locationData"></td>
-                </tr>
-                <tr>
-                    <td>Description</td>
-                    <td id="descriptionData"></td>
-                </tr>
-                <tr>
-                    <td id="temp">Current Temperature</td>
-                    <td id="tempData"></td>
-                </tr>
-                <tr>
-                    <td>Humidity</td>
-                    <td id="humidityData"></td>
-                </tr>
-                <tr>
-                    <td>Wind Speed</td>
-                    <td id="windData"></td>
-                </tr>
-            </tbody>
-        </table>
-        <p id="iconPlace" class="wi"></p>
+    <p id="loadingMessage" style="display: none">Loading...</p>
+    <div id="container">
+      <table>
+        <thead>
+          <th>Data</th>
+          <th>Response</th>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Location</td>
+            <td id="locationData"></td>
+          </tr>
+          <tr>
+            <td>Description</td>
+            <td id="descriptionData"></td>
+          </tr>
+          <tr>
+            <td id="temp">Current Temperature</td>
+            <td id="tempData"></td>
+          </tr>
+          <tr>
+            <td>Humidity</td>
+            <td id="humidityData"></td>
+          </tr>
+          <tr>
+            <td>Wind Speed</td>
+            <td id="windData"></td>
+          </tr>
+        </tbody>
+      </table>
+      
     </div>
-</body>
+    <div class="iconContainer">
+      <div id="iconPlace" class="wi" ></div>
+    </div>
+  </body>
 </html>
